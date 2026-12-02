@@ -1,0 +1,10 @@
+0  0
+1  1
+2  1
+6  8
+10  55
+Error: blank line
+Error: invalid input
+34  5702887
+Error: term cannot be negative
+20  6765

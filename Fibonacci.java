@@ -2,7 +2,7 @@
  * This program reads term numbers from input.txt and writes
  * each term number and its Fibonacci value to output.txt.
  *
- * @author  Your Name
+ * @author  Shem Irekpita
  * @version 1.0
  * @since   2026-12-02
  */
